@@ -1,0 +1,62 @@
+/* Page-specific / override styles */
+h1 {
+    color: #4b0082;
+    margin-bottom: 20px;
+}
+
+form input[type="text"] {
+    padding: 10px;
+    width: 60%;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+form button {
+    padding: 10px 20px;
+    background-color: #9370db;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #7b68ee;
+}
+
+.product {
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    margin: 15px 0;
+    background-color: rgba(255, 255, 255, 0.8);
+    text-align: left;
+}
+
+.product h2 {
+    font-size: 18px;
+    color: #4b0082;
+}
+
+.product a {
+    color: #800080;
+    text-decoration: none;
+}
+
+.product a:hover {
+    text-decoration: underline;
+}
+
+.back {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #9370db;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.back:hover {
+    background-color: #7b68ee;
+}

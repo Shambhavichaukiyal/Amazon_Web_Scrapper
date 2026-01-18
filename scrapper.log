@@ -1,0 +1,57 @@
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.102:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug: * Restarting with stat
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.102:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug:127.0.0.1 - - [18/Jan/2026 20:16:15] "GET / HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [18/Jan/2026 20:16:15] "GET /static/main.css HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [18/Jan/2026 20:16:15] "GET /static/style.css HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [18/Jan/2026 20:16:15] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+INFO:root:Scraped 16 products for search: tv
+ERROR:root:results.html
+INFO:werkzeug:127.0.0.1 - - [18/Jan/2026 20:16:19] "POST /review HTTP/1.1" 200 -
+INFO:root:Scraped 16 products for search: phone
+ERROR:root:results.html
+INFO:werkzeug:127.0.0.1 - - [18/Jan/2026 20:16:34] "POST /review HTTP/1.1" 200 -
+INFO:root:Scraped 16 products for search: phone
+ERROR:root:results.html
+INFO:werkzeug:127.0.0.1 - - [18/Jan/2026 20:16:35] "POST /review HTTP/1.1" 200 -
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.102:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug:127.0.0.1 - - [18/Jan/2026 20:19:59] "GET / HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [18/Jan/2026 20:19:59] "[36mGET /static/main.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Jan/2026 20:19:59] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+INFO:root:Scraped 16 products for search: tv
+ERROR:root:results.html
+INFO:werkzeug:127.0.0.1 - - [18/Jan/2026 20:20:02] "POST /review HTTP/1.1" 200 -
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.102:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug:127.0.0.1 - - [18/Jan/2026 20:20:57] "GET / HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [18/Jan/2026 20:20:57] "[36mGET /static/main.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Jan/2026 20:20:57] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+INFO:root:Scraped 22 products for search: tv
+ERROR:root:results.html
+INFO:werkzeug:127.0.0.1 - - [18/Jan/2026 20:21:02] "POST /review HTTP/1.1" 200 -
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.102:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug:127.0.0.1 - - [18/Jan/2026 20:23:42] "GET / HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [18/Jan/2026 20:23:42] "[36mGET /static/main.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [18/Jan/2026 20:23:42] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+INFO:root:Found 22 products for search: tv
+ERROR:root:results.html
+INFO:werkzeug:127.0.0.1 - - [18/Jan/2026 20:23:47] "POST /review HTTP/1.1" 200 -

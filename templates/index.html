@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Amazon Web Scraper</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='main.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Amazon Web Scraper</h1>
+        <form action="/review" method="POST">
+            <input type="text" name="search" placeholder="Enter product name" required>
+            <button type="submit">Search</button>
+        </form>
+    </div>
+</body>
+</html>
